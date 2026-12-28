@@ -59,7 +59,11 @@
         <a href="#contact" class="btn btn--primary">Plan your publication</a>
         <a href="#flipbook" class="link">See sample pages</a>
       </div>
-      <p class="hero__fact enter">Over 1,000 clients in 30 countries</p>
+      <dl class="hero__facts enter">
+        <div><dt>Clients</dt><dd>1,000+</dd></div>
+        <div><dt>Countries</dt><dd>30</dd></div>
+        <div><dt>Sponsors</dt><dd>7,000+</dd></div>
+      </dl>
     </div>
 
     <div class="hero__stage" aria-hidden="true">
@@ -76,8 +80,8 @@
 <!-- PRODUCTS -->
 <section class="sec" id="products">
   <div class="wrap">
-    <div class="sec__head">
-      <h2>Publications, flipbooks and websites</h2>
+    <div class="sec__head sec__head--split">
+      <p class="folio"><span>01</span>What we make</p><h2>Publications, flipbooks and websites</h2>
       <p class="sec__lede">Each one is about your company only: your operations, your people, your products. Never a general magazine with your competitor in it.</p>
     </div>
     <div class="cards">
@@ -104,7 +108,7 @@
 <section class="sec sec--dark" id="flipbook">
   <div class="wrap">
     <div class="sec__head">
-      <h2>Sample pages</h2>
+      <p class="folio"><span>02</span>Leaf through</p><h2>Sample pages</h2>
       <p class="sec__lede">Real pages from Tabell publications. Click a page, drag it or use the arrow keys.</p>
     </div>
     <div class="book-wrap">
@@ -122,7 +126,7 @@
 <section class="sec" id="model">
   <div class="wrap">
     <div class="sec__head">
-      <h2>Funded by your vendors</h2>
+      <p class="folio"><span>03</span>How it is paid for</p><h2>Funded by your vendors</h2>
       <p class="sec__lede">The companies you buy from want to be seen next to you. As sponsors, they help pay for a sales tool that is all about your business.</p>
     </div>
     <div class="model__grid">
@@ -130,15 +134,16 @@
         <svg viewBox="0 0 560 400" role="img" aria-label="Diagram: your vendors sponsor the publication, and the publication goes to your customers">
           <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
           <g class="flow__vendors">
-            <rect x="16" y="40" width="150" height="48" rx="4"/><text x="91" y="70">Vendor</text>
-            <rect x="16" y="176" width="150" height="48" rx="4"/><text x="91" y="206">Vendor</text>
-            <rect x="16" y="312" width="150" height="48" rx="4"/><text x="91" y="342">Vendor</text>
+            <rect x="16" y="40" width="150" height="48" rx="4"/><text x="91" y="70">3M</text>
+            <rect x="16" y="176" width="150" height="48" rx="4"/><text x="91" y="206">Siemens</text>
+            <rect x="16" y="312" width="150" height="48" rx="4"/><text x="91" y="342">Heineken</text>
           </g>
           <path class="flow__line" d="M166 64 C 226 64, 226 200, 262 200" marker-end="url(#arr)"/>
           <path class="flow__line" d="M166 200 L 262 200" marker-end="url(#arr)"/>
           <path class="flow__line" d="M166 336 C 226 336, 226 200, 262 200" marker-end="url(#arr)"/>
           <g class="flow__book"><rect x="268" y="130" width="112" height="140" rx="3"/><line x1="324" y1="130" x2="324" y2="270"/></g>
           <text x="324" y="296">Your publication</text>
+          <text class="flow__cap" x="91" y="20">Your vendors</text>
           <path class="flow__line flow__line--out" d="M384 200 L 448 200" marker-end="url(#arr)"/>
           <g class="flow__you"><circle cx="496" cy="200" r="46"/><text x="496" y="196">Your</text><text x="496" y="214">customers</text></g>
         </svg>
@@ -155,7 +160,7 @@
 <!-- PROCESS -->
 <section class="sec sec--alt" id="process">
   <div class="wrap">
-    <div class="sec__head"><h2>Our process</h2></div>
+    <div class="sec__head"><p class="folio"><span>04</span>From interview to doorstep</p><h2>Our process</h2></div>
     <div class="process__grid">
       <div class="process__visual" aria-hidden="true">
         <div class="frame">
@@ -186,11 +191,26 @@
 <!-- WORK -->
 <section class="sec" id="work">
   <div class="wrap">
-    <div class="sec__head">
-      <h2>Pages from our publications</h2>
-      <p class="sec__lede">Over 7,000 companies have sponsored our publications, including 3M, Procter &amp; Gamble, General Mills, Siemens, DuPont, Revlon, Heineken and Milwaukee. Select a spread to see it larger.</p>
+    <div class="sec__head sec__head--split">
+      <p class="folio"><span>05</span>Portfolio</p><h2>Pages from our publications</h2>
+      <p class="sec__lede">Every spread was written, shot and designed for one client. Select a spread to see it larger.</p>
     </div>
     <div class="spreads" id="spreads"></div>
+  </div>
+</section>
+
+
+<!-- SPONSORS -->
+<section class="sec sec--tight" id="sponsors">
+  <div class="wrap">
+    <div class="sponsors__head">
+      <p class="sponsors__big">7,000+</p>
+      <p class="sponsors__txt">companies have sponsored a Tabell publication. Among them 3M, Procter &amp; Gamble, General Mills, Siemens, DuPont, Honeywell, Kellogg’s and Pfizer.</p>
+    </div>
+    <div class="sponsors__wall">
+      <img src="assets/photos/sponsor-logos-1.jpg" alt="Logos of sponsors including P&amp;G, Kraft Foods, General Mills, 3M, Hershey’s, Emerson, DuPont, Abbott, Siemens, Goodyear, Kellogg’s, Pfizer and Steelcase" loading="lazy">
+      <img src="assets/photos/sponsor-logos-2.jpg" alt="Logos of sponsors including Clorox, Kimberly-Clark, Unilever, Dow, GE, Bacardi, Dole, Eaton, Heinz, Honeywell, HP, Medtronic, Rubbermaid and Sherwin-Williams" loading="lazy">
+    </div>
   </div>
 </section>
 
@@ -199,7 +219,7 @@
   <div class="wrap ind__grid">
     <div>
       <div class="sec__head sec__head--tight">
-        <h2>Industries we serve</h2>
+        <p class="folio"><span>06</span>Who we work with</p><h2>Industries we serve</h2>
         <p class="sec__lede">Over 1,000 clients in 30 industries, including these.</p>
       </div>
       <ol class="toc">
@@ -232,9 +252,9 @@
 <!-- VOICES -->
 <section class="sec" id="clients">
   <div class="wrap">
-    <div class="sec__head"><h2>What clients say</h2></div>
+    <div class="sec__head"><p class="folio"><span>07</span>Clients</p><h2>What clients say</h2></div>
     <div class="quotes">
-      <figure class="quote">
+      <figure class="quote quote--lead">
         <blockquote>“We ended up with a very elegant, full color publication that we are very proud of; a book that celebrates our 75 years in business.”</blockquote>
         <figcaption><b>Dave Roberts</b><span>Robertson Heating Supply</span></figcaption>
       </figure>
@@ -254,7 +274,7 @@
 <section class="sec sec--alt" id="partners">
   <div class="wrap">
     <div class="sec__head">
-      <h2>Associations and buying groups</h2>
+      <p class="folio"><span>08</span>Partners</p><h2>Associations and buying groups</h2>
       <p class="sec__lede">Many associations, buying groups and co-operatives have chosen Tabell as the preferred publisher for their members. We are a member or partner of these.</p>
     </div>
     <ul class="assoc">
@@ -278,7 +298,7 @@
 <section class="sec" id="planet">
   <div class="wrap planet__grid">
     <div>
-      <div class="sec__head sec__head--tight"><h2>Sustainable printing</h2></div>
+      <div class="sec__head sec__head--tight"><p class="folio"><span>09</span>Paper and ink</p><h2>Sustainable printing</h2></div>
       <p class="sec__lede">Every publication is printed on recycled and post-consumer paper, chlorine and acid free, with vegetable-based inks. Each one also comes as an eBook and a PDF.</p>
       <img class="planet__certs" src="assets/photos/certs.jpg" alt="Logos of the U.S. Green Building Council, the Canada Green Building Council and FSC" loading="lazy">
     </div>
@@ -293,12 +313,12 @@
 </section>
 
 <!-- CONTACT -->
-<section class="sec sec--alt" id="contact">
+<section class="sec sec--dark sec--contact" id="contact">
   <div class="wrap">
     <div class="contact__grid">
       <div>
         <div class="sec__head sec__head--tight">
-          <h2>Contact Tabell</h2>
+          <p class="folio"><span>10</span>Start yours</p><h2>Contact Tabell</h2>
           <p class="sec__lede">Tell us about your company. A project coordinator will reply about your publication, flipbook or website.</p>
         </div>
         <p class="contact__line"><a href="tel:+18778893417">1.877.889.3417</a></p>
