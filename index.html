@@ -30,7 +30,7 @@
       <a href="#products">Products</a>
       <a href="#model">Funding</a>
       <a href="#process">Process</a>
-      <a href="#work">Sample pages</a>
+      <a href="#flipbook">Sample pages</a>
       <a href="#contact">Contact</a>
     </nav>
     <a href="#contact" class="btn btn--primary nav__cta">Plan your publication</a>
@@ -38,7 +38,7 @@
   </div>
 </header>
 <div class="drawer" id="drawer" hidden>
-  <a href="#products">Products</a><a href="#model">Funding</a><a href="#process">Process</a><a href="#work">Sample pages</a><a href="#contact">Contact</a>
+  <a href="#products">Products</a><a href="#model">Funding</a><a href="#process">Process</a><a href="#flipbook">Sample pages</a><a href="#contact">Contact</a>
   <a href="#contact" class="btn btn--primary btn--block">Plan your publication</a>
 </div>
 
@@ -54,7 +54,7 @@
         <span class="plate plate--m" aria-hidden="true">Custom publications about your company</span>
         <span class="plate plate--y" aria-hidden="true">Custom publications about your company</span>
       </h1>
-      <p class="hero__lede enter">We write, photograph, design, print and ship a full-colour publication about your business. Your vendors help pay for it. Then we turn it into a flipbook and a website.</p>
+      <p class="hero__lede enter">We write, photograph, design, print and ship a full-color publication about your business. Your vendors help pay for it. Then we turn it into a flipbook and a website.</p>
       <div class="hero__ctas enter">
         <a href="#contact" class="btn btn--primary">Plan your publication</a>
         <a href="#flipbook" class="link">See sample pages</a>
@@ -80,8 +80,7 @@
 <!-- PRODUCTS -->
 <section class="sec" id="products">
   <div class="wrap">
-    <div class="sec__head sec__head--split">
-      <p class="folio"><span>01</span>What we make</p><h2>Publications, flipbooks and websites</h2>
+    <div class="sec__head"><h2>Publications, flipbooks and websites</h2>
       <p class="sec__lede">Each one is about your company only: your operations, your people, your products. Never a general magazine with your competitor in it.</p>
     </div>
     <div class="cards">
@@ -105,16 +104,16 @@
 </section>
 
 <!-- FLIPBOOK -->
-<section class="sec sec--dark" id="flipbook">
-  <div class="wrap">
-    <div class="sec__head">
-      <p class="folio"><span>02</span>Leaf through</p><h2>Sample pages</h2>
-      <p class="sec__lede">Real pages from Tabell publications. Click a page, drag it or use the arrow keys.</p>
+<section class="reader" id="flipbook">
+  <div class="reader__pin">
+    <div class="wrap reader__head">
+      <h2>Open one up</h2>
+      <p class="reader__cap" id="flipCap">Real sponsor pages from Tabell publications.</p>
     </div>
     <div class="book-wrap">
       <div class="book" id="book" tabindex="0" role="region" aria-label="Flipbook of sample pages. Use the left and right arrow keys to turn pages."></div>
     </div>
-    <div class="flip__controls">
+    <div class="wrap flip__controls">
       <button class="round" id="flipPrev" aria-label="Previous page">←</button>
       <span class="flip__count" id="flipCount" aria-live="polite">Cover</span>
       <button class="round" id="flipNext" aria-label="Next page">→</button>
@@ -124,35 +123,33 @@
 
 <!-- MODEL -->
 <section class="sec" id="model">
-  <div class="wrap">
-    <div class="sec__head">
-      <p class="folio"><span>03</span>How it is paid for</p><h2>Funded by your vendors</h2>
-      <p class="sec__lede">The companies you buy from want to be seen next to you. As sponsors, they help pay for a sales tool that is all about your business.</p>
+  <div class="wrap model__grid">
+    <div>
+      <h2>Your vendors help pay for it</h2>
+      <p class="sec__lede">The companies you buy from want to be seen next to you. They sponsor pages in your publication, and that helps fund it.</p>
+      <dl class="benefits">
+        <div><dt>Increase sales</dt><dd>Show your products and services professionally, so customers buy from you instead of a competitor.</dd></div>
+        <div><dt>Save money</dt><dd>Participating vendor sponsors help fund the publication.</dd></div>
+        <div><dt>Save time</dt><dd>We do the work, so you can concentrate on selling.</dd></div>
+      </dl>
     </div>
-    <div class="model__grid">
-      <figure class="flow">
-        <svg viewBox="0 0 560 400" role="img" aria-label="Diagram: your vendors sponsor the publication, and the publication goes to your customers">
-          <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
-          <g class="flow__vendors">
-            <rect x="16" y="40" width="150" height="48" rx="4"/><text x="91" y="70">3M</text>
-            <rect x="16" y="176" width="150" height="48" rx="4"/><text x="91" y="206">Siemens</text>
-            <rect x="16" y="312" width="150" height="48" rx="4"/><text x="91" y="342">Heineken</text>
-          </g>
-          <path class="flow__line" d="M166 64 C 226 64, 226 200, 262 200" marker-end="url(#arr)"/>
-          <path class="flow__line" d="M166 200 L 262 200" marker-end="url(#arr)"/>
-          <path class="flow__line" d="M166 336 C 226 336, 226 200, 262 200" marker-end="url(#arr)"/>
-          <g class="flow__book"><rect x="268" y="130" width="112" height="140" rx="3"/><line x1="324" y1="130" x2="324" y2="270"/></g>
-          <text x="324" y="296">Your publication</text>
-          <text class="flow__cap" x="91" y="20">Your vendors</text>
-          <path class="flow__line flow__line--out" d="M384 200 L 448 200" marker-end="url(#arr)"/>
-          <g class="flow__you"><circle cx="496" cy="200" r="46"/><text x="496" y="196">Your</text><text x="496" y="214">customers</text></g>
-        </svg>
-      </figure>
-      <ol class="benefits">
-        <li><h3>Increase sales</h3><p>Show your products and services professionally, so customers buy from you instead of a competitor.</p></li>
-        <li><h3>Save money</h3><p>Participating vendor sponsors help fund the publication.</p></li>
-        <li><h3>Save time</h3><p>We do the work, so you can concentrate on selling.</p></li>
-      </ol>
+    <figure class="proof">
+      <div class="proof__pages"><img src="assets/pages/s11-R.jpg" alt="Emerson sponsor page that names Robertson Heating Supply" loading="lazy"><img src="assets/pages/s15-R.jpg" alt="3M sponsor page congratulating Sanel Auto Parts on 75 years of operations" loading="lazy"></div>
+      <figcaption>In front, 3M congratulates Sanel Auto Parts on 75 years. Behind it, Emerson points readers to Robertson Heating Supply.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SPONSORS -->
+<section class="sec sec--tight" id="sponsors">
+  <div class="wrap">
+    <div class="sponsors__head">
+      <p class="sponsors__big">7,000+</p>
+      <p class="sponsors__txt">companies have sponsored a Tabell publication. Among them 3M, Procter &amp; Gamble, General Mills, Siemens, DuPont, Honeywell, Kellogg’s and Pfizer.</p>
+    </div>
+    <div class="sponsors__wall">
+      <img src="assets/photos/sponsor-logos-1.jpg" alt="Logos of sponsors including P&amp;G, Kraft Foods, General Mills, 3M, Hershey’s, Emerson, DuPont, Abbott, Siemens, Goodyear, Kellogg’s, Pfizer and Steelcase" loading="lazy">
+      <img src="assets/photos/sponsor-logos-2.jpg" alt="Logos of sponsors including Clorox, Kimberly-Clark, Unilever, Dow, GE, Bacardi, Dole, Eaton, Heinz, Honeywell, HP, Medtronic, Rubbermaid and Sherwin-Williams" loading="lazy">
     </div>
   </div>
 </section>
@@ -160,13 +157,12 @@
 <!-- PROCESS -->
 <section class="sec sec--alt" id="process">
   <div class="wrap">
-    <div class="sec__head"><p class="folio"><span>04</span>From interview to doorstep</p><h2>Our process</h2></div>
+    <div class="sec__head"><h2>Our process</h2></div>
     <div class="process__grid">
       <div class="process__visual" aria-hidden="true">
         <div class="frame">
-          <img class="pv is-on" data-step="0" src="assets/pages/s11-L.jpg" alt="">
-          <img class="pv" data-step="1" src="assets/photos/counter.jpg" alt="">
-          <img class="pv" data-step="2" src="assets/spreads/s05.jpg" alt="">
+          <img class="pv is-on" data-step="0 1" src="assets/photos/counter.jpg" alt="">
+          <img class="pv" data-step="2" src="assets/spreads/s14.jpg" alt="">
           <img class="pv" data-step="3" src="assets/photos/handover.jpg" alt="">
           <img class="pv" data-step="4" src="assets/photos/press.jpg" alt="">
           <img class="pv pv--contain" data-step="5" src="assets/photos/cover-trio.jpg" alt="">
@@ -188,72 +184,33 @@
   </div>
 </section>
 
-<!-- BAND -->
-<div class="band" aria-hidden="true">
-  <div class="band__row" data-dir="-1"><span>Food</span><i></i><span>Industrial supplies</span><i></i><span>Paper and packaging</span><i></i><span>Construction</span><i></i><span>Logistics</span><i></i><span>Medical</span><i></i><span>Office furniture</span><i></i><span>Food</span><i></i><span>Industrial supplies</span><i></i><span>Paper and packaging</span><i></i><span>Construction</span><i></i><span>Logistics</span><i></i><span>Medical</span><i></i><span>Office furniture</span><i></i></div>
-  <div class="band__row band__row--2" data-dir="1"><span>Lumber</span><i></i><span>Hardware</span><i></i><span>Auto and truck parts</span><i></i><span>Electronics</span><i></i><span>Audio-visual</span><i></i><span>Plumbing and HVAC</span><i></i><span>Heavy equipment</span><i></i><span>Lumber</span><i></i><span>Hardware</span><i></i><span>Auto and truck parts</span><i></i><span>Electronics</span><i></i><span>Audio-visual</span><i></i><span>Plumbing and HVAC</span><i></i><span>Heavy equipment</span><i></i></div>
-</div>
-
-<!-- WORK -->
-<section class="sec work" id="work">
-  <div class="work__pin">
-  <div class="wrap">
-    <div class="sec__head sec__head--split">
-      <p class="folio"><span>05</span>Portfolio</p><h2>Pages from our publications</h2>
-      <p class="sec__lede">Every spread was written, shot and designed for one client. Select a spread to see it larger.</p>
-    </div>
-  </div>
-    <div class="work__viewport"><div class="spreads" id="spreads"></div></div>
-    <div class="wrap work__bar"><span class="work__progress"><i id="workProg"></i></span><span class="work__hint">Keep scrolling</span></div>
-  </div>
-</section>
-
-
-<!-- SPONSORS -->
-<section class="sec sec--tight" id="sponsors">
-  <div class="wrap">
-    <div class="sponsors__head">
-      <p class="sponsors__big">7,000+</p>
-      <p class="sponsors__txt">companies have sponsored a Tabell publication. Among them 3M, Procter &amp; Gamble, General Mills, Siemens, DuPont, Honeywell, Kellogg’s and Pfizer.</p>
-    </div>
-    <div class="sponsors__wall">
-      <img src="assets/photos/sponsor-logos-1.jpg" alt="Logos of sponsors including P&amp;G, Kraft Foods, General Mills, 3M, Hershey’s, Emerson, DuPont, Abbott, Siemens, Goodyear, Kellogg’s, Pfizer and Steelcase" loading="lazy">
-      <img src="assets/photos/sponsor-logos-2.jpg" alt="Logos of sponsors including Clorox, Kimberly-Clark, Unilever, Dow, GE, Bacardi, Dole, Eaton, Heinz, Honeywell, HP, Medtronic, Rubbermaid and Sherwin-Williams" loading="lazy">
-    </div>
-  </div>
-</section>
-
 <!-- INDUSTRIES -->
 <section class="sec sec--alt" id="industries">
-  <div class="wrap ind__grid">
-    <div>
-      <div class="sec__head sec__head--tight">
-        <p class="folio"><span>06</span>Who we work with</p><h2>Industries we serve</h2>
-        <p class="sec__lede">Over 1,000 clients in 30 industries, including these.</p>
-      </div>
-      <ol class="toc">
-        <li><span>Food</span><i></i><b>01</b></li>
-        <li><span>Industrial supplies and tools</span><i></i><b>02</b></li>
-        <li><span>Paper and packaging</span><i></i><b>03</b></li>
-        <li><span>Construction</span><i></i><b>04</b></li>
-        <li><span>Logistics</span><i></i><b>05</b></li>
-        <li><span>Medical</span><i></i><b>06</b></li>
-        <li><span>Institutional and office furniture</span><i></i><b>07</b></li>
-        <li><span>Lumber and building materials</span><i></i><b>08</b></li>
-        <li><span>Hardware</span><i></i><b>09</b></li>
-        <li><span>Auto and truck parts</span><i></i><b>10</b></li>
-        <li><span>Electric and electronics</span><i></i><b>11</b></li>
-        <li><span>Audio-visual equipment</span><i></i><b>12</b></li>
-        <li><span>Plumbing, pipes and HVAC</span><i></i><b>13</b></li>
-        <li><span>Machinery and heavy equipment</span><i></i><b>14</b></li>
-      </ol>
-    </div>
-    <div class="usage">
-      <figure class="usage__photo"><img src="assets/photos/handover.jpg" alt="Three people in business clothes, one holding a Tabell publication" loading="lazy"></figure>
-      <h3>Where clients use it</h3>
-      <ul class="chips">
-        <li>Sales calls</li><li>Trade shows</li><li>Showrooms</li><li>Bids</li><li>Branch openings</li><li>Anniversaries</li><li>Meetings with new suppliers</li><li>Email to clients</li><li>Hiring</li><li>Honouring long-serving staff</li><li>Import and export</li><li>New markets</li><li>Mergers and acquisitions</li><li>Investor relations</li><li>As an extended line card</li>
+  <div class="wrap">
+    <h2>Thirty industries so far</h2>
+    <div class="ind__grid">
+      <ul class="ind" id="ind">
+        <li><button type="button" data-id="05" data-cap="Chiquita" aria-pressed="true">Food</button></li>
+        <li><button type="button" data-id="06" data-cap="3M and Milwaukee" aria-pressed="false">Industrial supplies and tools</button></li>
+        <li><button type="button" data-id="08" data-cap="Cascades and Ecolab" aria-pressed="false">Paper and packaging</button></li>
+        <li><button type="button" data-id="01" data-cap="Johns Manville and 3M" aria-pressed="false">Construction</button></li>
+        <li><button type="button" data-id="13" data-cap="NationaLease and Seven Seas Insurance" aria-pressed="false">Logistics</button></li>
+        <li><button type="button" data-id="09" data-cap="Depend and 3M" aria-pressed="false">Medical</button></li>
+        <li><button type="button" data-id="10" data-cap="American Leather and Global" aria-pressed="false">Office furniture</button></li>
+        <li><button type="button" data-id="15" data-cap="Tenneco and 3M" aria-pressed="false">Auto and truck parts</button></li>
+        <li><button type="button" data-id="04" data-cap="Lutron and Siemens" aria-pressed="false">Electric and electronics</button></li>
+        <li><button type="button" data-id="11" data-cap="American Standard and Emerson" aria-pressed="false">Plumbing and HVAC</button></li>
+        <li><button type="button" data-id="07" data-cap="Goodyear and Metso" aria-pressed="false">Machinery and heavy equipment</button></li>
       </ul>
+      <figure class="ind__view">
+        <button class="ind__open" id="indOpen" type="button" aria-label="See this spread larger"><img id="indL" src="assets/pages/s05-L.jpg" alt="Sponsor pages by Chiquita" width="323" height="423"><img id="indR" src="assets/pages/s05-R.jpg" alt="" width="323" height="423"></button>
+        <figcaption id="indCap">Chiquita</figcaption>
+      </figure>
+    </div>
+    <p class="ind__also">Also lumber and building materials, hardware and audio-visual equipment.</p>
+    <div class="usage">
+      <h3>Where clients use it</h3>
+      <p>Sales calls, trade shows, showrooms, bids, branch openings, anniversaries, meetings with new suppliers, hiring, honoring long-serving staff, import and export, new markets, mergers and acquisitions, investor relations.</p>
     </div>
   </div>
 </section>
@@ -261,7 +218,7 @@
 <!-- VOICES -->
 <section class="sec" id="clients">
   <div class="wrap">
-    <div class="sec__head"><p class="folio"><span>07</span>Clients</p><h2>What clients say</h2></div>
+    <div class="sec__head"><h2>What clients say</h2></div>
     <div class="quotes">
       <figure class="quote quote--lead">
         <blockquote>“We ended up with a very elegant, full color publication that we are very proud of; a book that celebrates our 75 years in business.”</blockquote>
@@ -282,8 +239,7 @@
 <!-- PARTNERS -->
 <section class="sec sec--alt" id="partners">
   <div class="wrap">
-    <div class="sec__head">
-      <p class="folio"><span>08</span>Partners</p><h2>Associations and buying groups</h2>
+    <div class="sec__head"><h2>Associations and buying groups</h2>
       <p class="sec__lede">Many associations, buying groups and co-operatives have chosen Tabell as the preferred publisher for their members. We are a member or partner of these.</p>
     </div>
     <ul class="assoc">
@@ -307,12 +263,12 @@
 <section class="sec" id="planet">
   <div class="wrap planet__grid">
     <div>
-      <div class="sec__head sec__head--tight"><p class="folio"><span>09</span>Paper and ink</p><h2>Sustainable printing</h2></div>
+      <div class="sec__head sec__head--tight"><h2>Sustainable printing</h2></div>
       <p class="sec__lede">Every publication is printed on recycled and post-consumer paper, chlorine and acid free, with vegetable-based inks. Each one also comes as an eBook and a PDF.</p>
       <img class="planet__certs" src="assets/photos/certs.jpg" alt="Logos of the U.S. Green Building Council, the Canada Green Building Council and FSC" loading="lazy">
     </div>
     <dl class="facts">
-      <div><dt>Paper</dt><dd>Recycled and post-consumer fibre</dd></div>
+      <div><dt>Paper</dt><dd>Recycled and post-consumer fiber</dd></div>
       <div><dt>Process</dt><dd>Chlorine and acid free</dd></div>
       <div><dt>Ink</dt><dd>Vegetable based</dd></div>
       <div><dt>Certified</dt><dd>FSC (Forest Stewardship Council)</dd></div>
@@ -326,17 +282,17 @@
   <div class="wrap">
     <div class="contact__grid">
       <div>
-        <div class="sec__head sec__head--tight">
-          <p class="folio"><span>10</span>Start yours</p><h2>Contact Tabell</h2>
+        <div class="sec__head sec__head--tight"><h2>Put your name on it</h2>
           <p class="sec__lede">Tell us about your company. A project coordinator will reply about your publication, flipbook or website.</p>
         </div>
+        <div class="mock" aria-hidden="true"><div class="mock__book"><div class="mock__edge"></div><div class="mock__cover"><span class="mock__name" data-cover>Your company</span><span class="mock__foot">Company profile</span></div></div></div>
         <p class="contact__line"><a href="tel:+18778893417">1.877.889.3417</a></p>
         <p class="contact__line"><a href="mailto:info@tabell.com">info@tabell.com</a></p>
       </div>
       <form class="form" id="form" novalidate>
         <div class="form__row">
           <label>Your name<input name="name" required autocomplete="name"><small class="err"></small></label>
-          <label>Company<input name="company" required autocomplete="organization"><small class="err"></small></label>
+          <label>Company<input name="company" maxlength="48" required autocomplete="organization"><small class="err"></small></label>
         </div>
         <div class="form__row">
           <label>Email<input name="email" type="email" required autocomplete="email"><small class="err"></small></label>
@@ -370,7 +326,7 @@
     </div>
     <div class="foot__bottom">
       <img src="assets/logo.png" alt="Tabell Communications Ltd." width="80" height="39">
-      <nav aria-label="Footer"><a href="#products">Products</a><a href="#model">Funding</a><a href="#process">Process</a><a href="#work">Sample pages</a><a href="#contact">Contact</a><a href="https://tabell.com/index_sp.html" lang="es">Español</a></nav>
+      <nav aria-label="Footer"><a href="#products">Products</a><a href="#model">Funding</a><a href="#process">Process</a><a href="#flipbook">Sample pages</a><a href="#contact">Contact</a><a href="https://tabell.com/index_sp.html" lang="es">Español</a></nav>
       <p>© 2026 Tabell Communications Ltd., a Tellus Media Company</p>
       <p class="foot__credit">Website concept by ClearScaler</p>
     </div>
