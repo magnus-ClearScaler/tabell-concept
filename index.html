@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
@@ -188,14 +188,23 @@
   </div>
 </section>
 
+<!-- BAND -->
+<div class="band" aria-hidden="true">
+  <div class="band__row" data-dir="-1"><span>Food</span><i></i><span>Industrial supplies</span><i></i><span>Paper and packaging</span><i></i><span>Construction</span><i></i><span>Logistics</span><i></i><span>Medical</span><i></i><span>Office furniture</span><i></i><span>Food</span><i></i><span>Industrial supplies</span><i></i><span>Paper and packaging</span><i></i><span>Construction</span><i></i><span>Logistics</span><i></i><span>Medical</span><i></i><span>Office furniture</span><i></i></div>
+  <div class="band__row band__row--2" data-dir="1"><span>Lumber</span><i></i><span>Hardware</span><i></i><span>Auto and truck parts</span><i></i><span>Electronics</span><i></i><span>Audio-visual</span><i></i><span>Plumbing and HVAC</span><i></i><span>Heavy equipment</span><i></i><span>Lumber</span><i></i><span>Hardware</span><i></i><span>Auto and truck parts</span><i></i><span>Electronics</span><i></i><span>Audio-visual</span><i></i><span>Plumbing and HVAC</span><i></i><span>Heavy equipment</span><i></i></div>
+</div>
+
 <!-- WORK -->
-<section class="sec" id="work">
+<section class="sec work" id="work">
+  <div class="work__pin">
   <div class="wrap">
     <div class="sec__head sec__head--split">
       <p class="folio"><span>05</span>Portfolio</p><h2>Pages from our publications</h2>
       <p class="sec__lede">Every spread was written, shot and designed for one client. Select a spread to see it larger.</p>
     </div>
-    <div class="spreads" id="spreads"></div>
+  </div>
+    <div class="work__viewport"><div class="spreads" id="spreads"></div></div>
+    <div class="wrap work__bar"><span class="work__progress"><i id="workProg"></i></span><span class="work__hint">Keep scrolling</span></div>
   </div>
 </section>
 

@@ -154,4 +154,84 @@
     location.href = `mailto:info@tabell.com?subject=${encodeURIComponent('Publication enquiry: ' + d.get('company'))}&body=${encodeURIComponent(body)}`;
     note.textContent = 'Your email app should now open with the message ready to send.';
   });
+
+  /* ---------- motion layer ---------- */
+  if (!reduce) {
+    const desk = matchMedia('(min-width: 1024px)');
+    const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+    /* reveals */
+    const groups = ['.sec__head', '.cards', '.benefits', '.quotes', '.assoc', '.toc', '.chips', '.facts', '.sponsors__head', '.sponsors__wall', '.flow', '.usage__photo', '.contact__grid > div', '.form', '.offices'];
+    const rv = [];
+    groups.forEach(g => $$(g).forEach(el => {
+      const kids = el.matches('.cards,.quotes,.assoc,.toc,.chips,.offices,.benefits,.facts') ? [...el.children] : [el];
+      kids.forEach((k, i) => { k.classList.add('rv'); k.style.setProperty('--i', Math.min(i, 8)); rv.push(k); });
+    }));
+    const rio = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    rv.forEach(el => rio.observe(el));
+
+    /* hero: mouse tilt (eased) */
+    const stack = $('.stack'), hero = $('.hero'), copy = $('.hero__copy');
+    let mx = 0, my = 0, tx = 0, ty = 0;
+    hero.addEventListener('pointermove', e => {
+      const r = hero.getBoundingClientRect();
+      tx = (e.clientX - r.left) / r.width * 2 - 1;
+      ty = (e.clientY - r.top) / r.height * 2 - 1;
+    });
+    hero.addEventListener('pointerleave', () => { tx = 0; ty = 0; });
+
+    /* portfolio pin */
+    const work = $('#work'), track = $('#spreads'), prog = $('#workProg');
+    let extra = 0;
+    const layoutWork = () => {
+      if (desk.matches) {
+        work.classList.add('is-h');
+        extra = Math.max(0, track.scrollWidth - innerWidth);
+        work.style.height = `${innerHeight - 72 + extra}px`;
+      } else {
+        work.classList.remove('is-h');
+        work.style.height = '';
+        track.style.transform = '';
+        extra = 0;
+      }
+    };
+    layoutWork();
+    addEventListener('resize', layoutWork);
+    addEventListener('load', layoutWork);
+
+    const rows = $$('.band__row'), band = $('.band');
+
+    const frame = () => {
+      mx += (tx - mx) * .06; my += (ty - my) * .06;
+      const hr = hero.getBoundingClientRect();
+      const hsp = clamp(-hr.top / (hr.height * .9));
+      stack.style.setProperty('--mx', mx.toFixed(4));
+      stack.style.setProperty('--my', my.toFixed(4));
+      stack.style.setProperty('--sp', hsp.toFixed(4));
+      copy.style.setProperty('--hsp', hsp.toFixed(4));
+
+      if (extra) {
+        const p = clamp((72 - work.getBoundingClientRect().top) / extra);
+        track.style.transform = `translate3d(${-p * extra}px,0,0)`;
+        prog.style.transform = `scaleX(${p})`;
+      }
+      const br = band.getBoundingClientRect();
+      if (br.bottom > 0 && br.top < innerHeight) {
+        const bp = (innerHeight - br.top) / (innerHeight + br.height);
+        rows.forEach(r => { r.style.transform = `translate3d(${(+r.dataset.dir * (bp - .5) * 30) - 10}%,0,0)`; });
+      }
+      requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+
+    /* spread tilt while the track moves */
+    track.addEventListener('pointermove', e => {
+      const b = e.target.closest('.spread'); if (!b || !work.classList.contains('is-h')) return;
+      const r = b.getBoundingClientRect();
+      b.style.setProperty('--ry', `${((e.clientX - r.left) / r.width - .5) * 10}deg`);
+    });
+    track.addEventListener('pointerout', e => { const b = e.target.closest('.spread'); if (b) b.style.setProperty('--ry', '0deg'); });
+  }
 })();
